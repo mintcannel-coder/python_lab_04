@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "algorithm-lab"
+version = "0.1.0"
+description = "алгоритмический пакет"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["algorithms", "algorithms.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
